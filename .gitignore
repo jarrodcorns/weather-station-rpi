@@ -1,0 +1,13 @@
+# Raspberry Pi runtime data and virtualenvs
+rpi/data/
+rpi-data/
+venv/
+.venv*/
+__pycache__/
+*.pyc
+# Prebuilt files for GitHub releases (not committed)
+release-assets/
+*.log
+.vscode/
+.idea/
+.DS_Store
